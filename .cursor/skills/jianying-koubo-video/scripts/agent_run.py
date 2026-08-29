@@ -79,6 +79,10 @@ def main() -> int:
     ap.add_argument("--no-cloud", action="store_true")
     args = ap.parse_args()
 
+    # 有本地分镜图时，预览 MP4 默认改用 stock_local，避免 kinetic 占位卡盖住素材
+    if args.stills_dir and args.visual == "kinetic":
+        args.visual = "stock_local"
+
     ensure_env(force_bootstrap=args.bootstrap)
 
     if args.bootstrap and not args.script:

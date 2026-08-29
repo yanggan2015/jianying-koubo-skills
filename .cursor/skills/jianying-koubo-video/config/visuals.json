@@ -7,7 +7,7 @@
       "label": "本地/项目素材库",
       "jianying_like": "在线素材库(本地替代)",
       "points": 0,
-      "description": "使用 --stock-dir 下的 mp4/mov；无素材时回退纯色底",
+      "description": "使用 --stock-dir 下的 jpg/png/webp/mp4/mov；无素材时回退纯色底。有分镜图时优先此模式",
       "mode": "broll",
       "style_preset": "meme"
     },

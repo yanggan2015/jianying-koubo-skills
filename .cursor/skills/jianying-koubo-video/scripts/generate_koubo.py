@@ -146,10 +146,14 @@ HIT_KEYWORDS = (
 def list_stock(stock_dir: Optional[Path]) -> List[Path]:
     if not stock_dir or not stock_dir.exists():
         return []
-    files = []
-    for ext in ("*.mp4", "*.mov", "*.MP4", "*.MOV"):
-        files.extend(stock_dir.glob(ext))
-    return sorted(files, key=lambda p: p.name)
+    # Windows 下 glob 大小写不敏感，*.png/*.PNG 会重复；用后缀集合去重
+    exts = {".mp4", ".mov", ".png", ".jpg", ".jpeg", ".webp"}
+    files = [
+        p
+        for p in stock_dir.iterdir()
+        if p.is_file() and p.suffix.lower() in exts
+    ]
+    return sorted(files, key=lambda p: p.name.lower())
 
 
 def font_file() -> str:
