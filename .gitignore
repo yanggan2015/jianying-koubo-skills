@@ -1,0 +1,38 @@
+# generated media / caches
+output/
+assets/
+**/koubo_work/
+**/__pycache__/
+*.pyc
+*.pyo
+*.mp4
+*.mov
+*.mkv
+*.ogg
+*.wav
+*.m4a
+*.aac
+*.ass
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+!**/examples/**
+
+# local / temp
+_*.png
+_*.jpg
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.zip
+
+# optional large local caches
+cloud_cache/
+skills/_jy_extract/
+skills/_jianying-editor.zip

@@ -1,0 +1,60 @@
+{
+  "ui_mapping_note": "对应剪映「AI文字成片」里的可选项。积分画风/官方在线素材库无法被 Agent 点击或扣积分调用；下列为本 skill 可实际执行的等价项。",
+  "default": "stock_local",
+  "options": [
+    {
+      "id": "stock_local",
+      "label": "本地/项目素材库",
+      "jianying_like": "在线素材库(本地替代)",
+      "points": 0,
+      "description": "使用 --stock-dir 下的 mp4/mov；无素材时回退纯色底",
+      "mode": "broll",
+      "style_preset": "meme"
+    },
+    {
+      "id": "kinetic",
+      "label": "动态图文",
+      "jianying_like": "智能画风(轻量替代，无积分)",
+      "points": 0,
+      "description": "无需实拍：每段换色动效底板 + 大字幕，画面不单调",
+      "mode": "kinetic_color",
+      "style_preset": "kinetic"
+    },
+    {
+      "id": "cinematic",
+      "label": "电影感压暗",
+      "jianying_like": "写实/胶片(风格近似)",
+      "points": 0,
+      "description": "素材竖裁 + 更强压暗与对比",
+      "mode": "broll",
+      "style_preset": "cinematic"
+    },
+    {
+      "id": "clean",
+      "label": "干净明亮",
+      "jianying_like": "清新写实",
+      "points": 0,
+      "description": "提亮、轻遮罩，适合知识口播",
+      "mode": "broll",
+      "style_preset": "clean"
+    },
+    {
+      "id": "draft_only",
+      "label": "仅写剪映草稿",
+      "jianying_like": "生成后进剪映精修",
+      "points": 0,
+      "description": "不导出 MP4，只写入草稿供手动换官方素材",
+      "mode": "draft",
+      "style_preset": "draft_only"
+    },
+    {
+      "id": "jy_ai_manual",
+      "label": "【需手动】剪映官方AI文字成片",
+      "jianying_like": "智能画风/华丽古风/胶片相机等(积分)",
+      "points": 100,
+      "description": "Agent 无法自动点选扣积分。请在剪映里打开 AI文字成片，粘贴文案后自选画风生成。",
+      "mode": "manual_jianying_ai",
+      "style_preset": null
+    }
+  ]
+}

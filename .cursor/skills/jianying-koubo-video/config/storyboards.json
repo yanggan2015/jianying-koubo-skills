@@ -1,0 +1,23 @@
+{
+  "default": "smart",
+  "options": [
+    {
+      "id": "smart",
+      "label": "智能分镜",
+      "jianying_like": "智能分镜",
+      "description": "按句切镜，金句单独一镜，画面切换更密、不单调"
+    },
+    {
+      "id": "paragraph",
+      "label": "按段落",
+      "jianying_like": "粗分镜",
+      "description": "空行分段，一段一镜"
+    },
+    {
+      "id": "sentence",
+      "label": "按句子",
+      "jianying_like": "细切",
+      "description": "每个句号/问号/叹号一镜"
+    }
+  ]
+}

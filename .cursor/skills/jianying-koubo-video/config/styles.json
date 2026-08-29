@@ -1,0 +1,54 @@
+{
+  "default": "meme",
+  "styles": {
+    "meme": {
+      "label": "网感口播",
+      "description": "实拍/素材竖裁 + 底部大字幕 + 角标，适合抖音风格口播",
+      "mode": "broll",
+      "brightness": -0.08,
+      "saturation": 1.05,
+      "bottom_shade": 0.55,
+      "caption_size": 70,
+      "punch_color": "&H0000F0FF",
+      "crf": 17
+    },
+    "cinematic": {
+      "label": "电影感",
+      "description": "更暗对比、略低饱和、更大字幕描边，偏叙事",
+      "mode": "broll",
+      "brightness": -0.14,
+      "saturation": 0.92,
+      "bottom_shade": 0.65,
+      "caption_size": 66,
+      "punch_color": "&H00A0D0FF",
+      "crf": 16
+    },
+    "clean": {
+      "label": "干净清晰",
+      "description": "提亮、轻遮罩、字幕克制，适合知识讲解",
+      "mode": "broll",
+      "brightness": 0.02,
+      "saturation": 1.0,
+      "bottom_shade": 0.4,
+      "caption_size": 64,
+      "punch_color": "&H0000E0FF",
+      "crf": 18
+    },
+    "kinetic": {
+      "label": "动态图文",
+      "description": "无需素材：HTML 动效录屏 + 旁白（需 Playwright）",
+      "mode": "kinetic",
+      "caption_size": 64,
+      "punch_color": "&H0000E5FF",
+      "crf": 17
+    },
+    "draft_only": {
+      "label": "仅剪映草稿",
+      "description": "只写剪映草稿（配音+字幕+底图），不导出 MP4",
+      "mode": "draft",
+      "caption_size": 8,
+      "punch_color": "&H0000F0FF",
+      "crf": 18
+    }
+  }
+}

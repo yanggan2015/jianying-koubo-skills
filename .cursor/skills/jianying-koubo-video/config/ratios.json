@@ -1,0 +1,10 @@
+{
+  "default": "9:16",
+  "options": [
+    {"id": "9:16", "label": "竖屏 9:16", "width": 1080, "height": 1920, "jianying_like": "9:16"},
+    {"id": "16:9", "label": "横屏 16:9", "width": 1920, "height": 1080, "jianying_like": "16:9"},
+    {"id": "1:1", "label": "方形 1:1", "width": 1080, "height": 1080, "jianying_like": "1:1"},
+    {"id": "4:3", "label": "4:3", "width": 1440, "height": 1080, "jianying_like": "4:3"},
+    {"id": "3:4", "label": "3:4", "width": 1080, "height": 1440, "jianying_like": "3:4"}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "default": "manbo",
+  "notes": "曼波讲故事等剪映原生音色走 SAMI；失败时回退 Edge。display 名与 alias 都可用于 --voice。",
+  "voices": [
+    {
+      "alias": "manbo",
+      "display": "曼波讲故事",
+      "speaker_id": "ICL_zh_female_manbo_jianying",
+      "backend": "sami",
+      "edge_fallback": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "alias": "huoli",
+      "display": "活力男声",
+      "speaker_id": "zh_male_huoli",
+      "backend": "sami",
+      "edge_fallback": "zh-CN-YunxiNeural"
+    },
+    {
+      "alias": "xiaopengyou",
+      "display": "小孩",
+      "speaker_id": "zh_female_xiaopengyou",
+      "backend": "sami",
+      "edge_fallback": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "alias": "chenwen",
+      "display": "沉稳解说",
+      "speaker_id": "BV701_streaming",
+      "backend": "sami",
+      "edge_fallback": "zh-CN-YunyangNeural"
+    },
+    {
+      "alias": "qingliang",
+      "display": "清亮男声",
+      "speaker_id": "zh_male_iclvop_xiaolinkepu",
+      "backend": "sami",
+      "edge_fallback": "zh-CN-YunxiNeural"
+    },
+    {
+      "alias": "wenrou",
+      "display": "温柔姐姐",
+      "speaker_id": "zh_female_inspirational",
+      "backend": "sami",
+      "edge_fallback": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "alias": "yunxi",
+      "display": "Edge云希(男)",
+      "speaker_id": "zh-CN-YunxiNeural",
+      "backend": "edge",
+      "edge_fallback": "zh-CN-YunxiNeural"
+    },
+    {
+      "alias": "xiaoxiao",
+      "display": "Edge晓晓(女)",
+      "speaker_id": "zh-CN-XiaoxiaoNeural",
+      "backend": "edge",
+      "edge_fallback": "zh-CN-XiaoxiaoNeural"
+    }
+  ]
+}
